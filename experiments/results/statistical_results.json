@@ -1,0 +1,58 @@
+[
+  {
+    "comparison": "A_LLM_ONLY_vs_C_PROOFMESH",
+    "sample_size": 12,
+    "contingency_table": {
+      "a_both_correct": 12,
+      "b_c1_only": 0,
+      "c_c2_only": 0,
+      "d_both_incorrect": 0
+    },
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "significant_at_05": false,
+    "effect_direction": "TIE"
+  },
+  {
+    "comparison": "C_PROOFMESH_vs_D_ENHANCED_CORRECTION",
+    "sample_size": 12,
+    "contingency_table": {
+      "a_both_correct": 12,
+      "b_c1_only": 0,
+      "c_c2_only": 0,
+      "d_both_incorrect": 0
+    },
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "significant_at_05": false,
+    "effect_direction": "TIE"
+  },
+  {
+    "comparison": "A_LLM_ONLY_vs_D_ENHANCED_CORRECTION",
+    "sample_size": 12,
+    "contingency_table": {
+      "a_both_correct": 12,
+      "b_c1_only": 0,
+      "c_c2_only": 0,
+      "d_both_incorrect": 0
+    },
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "significant_at_05": false,
+    "effect_direction": "TIE"
+  },
+  {
+    "comparison": "B_STRUCTURED_vs_C_PROOFMESH",
+    "sample_size": 12,
+    "contingency_table": {
+      "a_both_correct": 11,
+      "b_c1_only": 0,
+      "c_c2_only": 1,
+      "d_both_incorrect": 0
+    },
+    "statistic": 1.0,
+    "p_value": 1.0,
+    "significant_at_05": false,
+    "effect_direction": "C_PROOFMESH > B_STRUCTURED"
+  }
+]

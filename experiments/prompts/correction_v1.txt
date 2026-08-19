@@ -1,0 +1,39 @@
+You are a neuro-symbolic formal logic repair expert.
+
+Task: Correct an erroneous propositional formalization based on a solver-generated counterexample and semantic faithfulness critique.
+
+Input:
+- Natural Language Argument:
+  Premises: {premises}
+  Conclusion: {conclusion}
+- Previous Flawed Formalization:
+  Formal Premises: {previous_formal_premises}
+  Formal Conclusion: {previous_formal_conclusion}
+- Solver Counterexample:
+  {countermodel}
+- Semantic Critique:
+  {critique}
+
+Instructions:
+1. Re-analyze the natural language statements carefully.
+2. Fix any inverted conditionals, mislabeled atoms, missing connectives, or incorrect scope.
+3. Retain identical atomic variable names across statements where referring to the same concept.
+4. Output the corrected Abstract Syntax Tree (AST).
+
+Respond ONLY with a JSON object:
+{
+  "correction_notes": "<concise explanation of what was fixed>",
+  "premises": [
+    {
+      "natural_language": "<original text>",
+      "ast": <LogicNode>,
+      "confidence": <float 0.0-1.0>
+    }
+  ],
+  "conclusion": {
+    "natural_language": "<original text>",
+    "ast": <LogicNode>,
+    "confidence": <float 0.0-1.0>
+  },
+  "all_atoms": ["Atom1", "Atom2", ...]
+}

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-08-19 12:09:06",
+  "total_test_cases": 12,
+  "condition_a_llm_only": {
+    "paraphrase_consistency": 1.0,
+    "premise_reorder_consistency": 1.0,
+    "atom_rename_consistency": 1.0,
+    "distractor_consistency": 1.0,
+    "sentence_restructure_consistency": 1.0,
+    "equivalent_wording_consistency": 0.0,
+    "overall_robustness_score": 0.9167,
+    "total_transformations": 12
+  },
+  "condition_c_proofmesh": {
+    "paraphrase_consistency": 1.0,
+    "premise_reorder_consistency": 0.5,
+    "atom_rename_consistency": 0.5,
+    "distractor_consistency": 0.5,
+    "sentence_restructure_consistency": 0.5,
+    "equivalent_wording_consistency": 0.0,
+    "overall_robustness_score": 0.6667,
+    "total_transformations": 12
+  },
+  "condition_d_enhanced": {
+    "paraphrase_consistency": 1.0,
+    "premise_reorder_consistency": 0.5,
+    "atom_rename_consistency": 0.5,
+    "distractor_consistency": 0.5,
+    "sentence_restructure_consistency": 0.5,
+    "equivalent_wording_consistency": 0.0,
+    "overall_robustness_score": 0.6667,
+    "total_transformations": 12
+  }
+}

@@ -1,0 +1,13 @@
+id,ground_truth,predicted,correct,difficulty,logic_pattern,formalization_success,verification_status,correction_status,error_taxonomy,latency_ms,argument
+mp_001,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,3988.7,"If it rains, then the ground is wet. We know that it rains. Therefore, the ground is wet."
+mp_002,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,503.8,"If the alarm sounds, then the building evacuates. We know that the alarm sounds. Therefore, the building evacuates."
+mp_003,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,2097.67,"If the power goes out, then the lights turn off. We know that the power goes out. Therefore, the lights turn off."
+mp_004,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,1816.46,"If Alice studies hard, then Alice passes the exam. We know that Alice studies hard. Therefore, Alice passes the exam."
+mp_005,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,1626.99,"If the price drops, then demand increases. We know that the price drops. Therefore, demand increases."
+mp_006,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,649.68,"If the temperature drops below zero, then the lake freezes over. We know that the temperature drops below zero. Therefore, the lake freezes over."
+mp_007,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,313.6,"If the code compiles cleanly, then the automated tests pass. We know that the code compiles cleanly. Therefore, the automated tests pass."
+mp_008,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,644.56,"If the patient takes the medication, then the infection clears. We know that the patient takes the medication. Therefore, the infection clears."
+mp_009,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,778.83,"If the soil is rich in nitrogen, then the crops yield heavily. We know that the soil is rich in nitrogen. Therefore, the crops yield heavily."
+mp_010,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,1505.33,"If the engine overheats, then the warning light blinks. We know that the engine overheats. Therefore, the warning light blinks."
+mp_011,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,2184.91,"If the currency depreciates, then exports become cheaper. We know that the currency depreciates. Therefore, exports become cheaper."
+mp_012,VALID,VALID,True,L1,modus_ponens,True,VALID,N/A,NO_ERROR,1594.21,"If the satellite transmits signal, then the ground station receives telemetry. We know that the satellite transmits signal. Therefore, the ground station receives telemetry."

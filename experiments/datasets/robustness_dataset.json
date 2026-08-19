@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "rob_para_001",
+    "base_id": "mp_001",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever it rains, it necessarily follows that the ground is wet. We know that it rains. Consequently, the ground is wet.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_002",
+    "base_id": "mp_001",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that it rains. If it rains, then the ground is wet. Therefore, the ground is wet.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_003",
+    "base_id": "mp_001",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If it precipitates, then the terrain is saturated. We know that it precipitates. Therefore, the terrain is saturated.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_004",
+    "base_id": "mp_001",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If it rains, then the ground is wet. We know that it rains. Therefore, the ground is wet.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_005",
+    "base_id": "mp_001",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If it rains, then the ground is wet.; We know that it rains. \u2014 we deduce that the ground is wet.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_006",
+    "base_id": "mp_001",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If it rains, then the ground is wet. Therefore, the ground is wet.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_007",
+    "base_id": "mp_002",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the alarm sounds, it necessarily follows that the building evacuates. We know that the alarm sounds. Consequently, the building evacuates.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_008",
+    "base_id": "mp_002",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the alarm sounds. If the alarm sounds, then the building evacuates. Therefore, the building evacuates.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_009",
+    "base_id": "mp_002",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If the siren blares, then the facility clears. We know that the siren blares. Therefore, the facility clears.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_010",
+    "base_id": "mp_002",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the alarm sounds, then the building evacuates. We know that the alarm sounds. Therefore, the building evacuates.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_011",
+    "base_id": "mp_002",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the alarm sounds, then the building evacuates.; We know that the alarm sounds. \u2014 we deduce that the building evacuates.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_012",
+    "base_id": "mp_002",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the alarm sounds, then the building evacuates. Therefore, the building evacuates.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_013",
+    "base_id": "mp_003",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the power goes out, it necessarily follows that the lights turn off. We know that the power goes out. Consequently, the lights turn off.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_014",
+    "base_id": "mp_003",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the power goes out. If the power goes out, then the lights turn off. Therefore, the lights turn off.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_015",
+    "base_id": "mp_003",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the power goes out, then the lights turn off. We know that the power goes out. Therefore, the lights turn off.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_016",
+    "base_id": "mp_003",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the power goes out, then the lights turn off.; We know that the power goes out. \u2014 we deduce that the lights turn off.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_017",
+    "base_id": "mp_003",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the power goes out, then the lights turn off. Therefore, the lights turn off.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_018",
+    "base_id": "mp_004",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever Alice studies hard, it necessarily follows that Alice passes the exam. We know that Alice studies hard. Consequently, Alice passes the exam.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_019",
+    "base_id": "mp_004",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that Alice studies hard. If Alice studies hard, then Alice passes the exam. Therefore, Alice passes the exam.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_020",
+    "base_id": "mp_004",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If Bob studies hard, then Bob passes the exam. We know that Bob studies hard. Therefore, Bob passes the exam.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_021",
+    "base_id": "mp_004",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If Alice studies hard, then Alice passes the exam. We know that Alice studies hard. Therefore, Alice passes the exam.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_022",
+    "base_id": "mp_004",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If Alice studies hard, then Alice passes the exam.; We know that Alice studies hard. \u2014 we deduce that Alice passes the exam.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_023",
+    "base_id": "mp_004",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If Alice studies hard, then Alice passes the exam. Therefore, Alice passes the exam.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_024",
+    "base_id": "mp_005",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the price drops, it necessarily follows that demand increases. We know that the price drops. Consequently, demand increases.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_025",
+    "base_id": "mp_005",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the price drops. If the price drops, then demand increases. Therefore, demand increases.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_026",
+    "base_id": "mp_005",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the price drops, then demand increases. We know that the price drops. Therefore, demand increases.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_027",
+    "base_id": "mp_005",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the price drops, then demand increases.; We know that the price drops. \u2014 we deduce that demand increases.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_028",
+    "base_id": "mp_005",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the price drops, then demand increases. Therefore, demand increases.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_029",
+    "base_id": "mp_006",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the temperature drops below zero, it necessarily follows that the lake freezes over. We know that the temperature drops below zero. Consequently, the lake freezes over.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_030",
+    "base_id": "mp_006",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the temperature drops below zero. If the temperature drops below zero, then the lake freezes over. Therefore, the lake freezes over.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_031",
+    "base_id": "mp_006",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the temperature drops below zero, then the lake freezes over. We know that the temperature drops below zero. Therefore, the lake freezes over.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_032",
+    "base_id": "mp_006",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the temperature drops below zero, then the lake freezes over.; We know that the temperature drops below zero. \u2014 we deduce that the lake freezes over.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_033",
+    "base_id": "mp_006",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the temperature drops below zero, then the lake freezes over. Therefore, the lake freezes over.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_034",
+    "base_id": "mp_007",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the code compiles cleanly, it necessarily follows that the automated tests pass. We know that the code compiles cleanly. Consequently, the automated tests pass.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_035",
+    "base_id": "mp_007",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the code compiles cleanly. If the code compiles cleanly, then the automated tests pass. Therefore, the automated tests pass.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_036",
+    "base_id": "mp_007",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the code compiles cleanly, then the automated tests pass. We know that the code compiles cleanly. Therefore, the automated tests pass.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_037",
+    "base_id": "mp_007",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the code compiles cleanly, then the automated tests pass.; We know that the code compiles cleanly. \u2014 we deduce that the automated tests pass.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_038",
+    "base_id": "mp_007",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the code compiles cleanly, then the automated tests pass. Therefore, the automated tests pass.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_039",
+    "base_id": "mp_008",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the patient takes the medication, it necessarily follows that the infection clears. We know that the patient takes the medication. Consequently, the infection clears.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_040",
+    "base_id": "mp_008",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the patient takes the medication. If the patient takes the medication, then the infection clears. Therefore, the infection clears.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_041",
+    "base_id": "mp_008",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the patient takes the medication, then the infection clears. We know that the patient takes the medication. Therefore, the infection clears.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_042",
+    "base_id": "mp_008",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the patient takes the medication, then the infection clears.; We know that the patient takes the medication. \u2014 we deduce that the infection clears.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_043",
+    "base_id": "mp_008",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the patient takes the medication, then the infection clears. Therefore, the infection clears.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_044",
+    "base_id": "mp_009",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the soil is rich in nitrogen, it necessarily follows that the crops yield heavily. We know that the soil is rich in nitrogen. Consequently, the crops yield heavily.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_045",
+    "base_id": "mp_009",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the soil is rich in nitrogen. If the soil is rich in nitrogen, then the crops yield heavily. Therefore, the crops yield heavily.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_046",
+    "base_id": "mp_009",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the soil is rich in nitrogen, then the crops yield heavily. We know that the soil is rich in nitrogen. Therefore, the crops yield heavily.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_047",
+    "base_id": "mp_009",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the soil is rich in nitrogen, then the crops yield heavily.; We know that the soil is rich in nitrogen. \u2014 we deduce that the crops yield heavily.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_048",
+    "base_id": "mp_009",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the soil is rich in nitrogen, then the crops yield heavily. Therefore, the crops yield heavily.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_049",
+    "base_id": "mp_010",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the engine overheats, it necessarily follows that the warning light blinks. We know that the engine overheats. Consequently, the warning light blinks.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_050",
+    "base_id": "mp_010",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the engine overheats. If the engine overheats, then the warning light blinks. Therefore, the warning light blinks.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_051",
+    "base_id": "mp_010",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the engine overheats, then the warning light blinks. We know that the engine overheats. Therefore, the warning light blinks.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_052",
+    "base_id": "mp_010",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the engine overheats, then the warning light blinks.; We know that the engine overheats. \u2014 we deduce that the warning light blinks.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_053",
+    "base_id": "mp_010",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the engine overheats, then the warning light blinks. Therefore, the warning light blinks.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_054",
+    "base_id": "mp_011",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the currency depreciates, it necessarily follows that exports become cheaper. We know that the currency depreciates. Consequently, exports become cheaper.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_055",
+    "base_id": "mp_011",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the currency depreciates. If the currency depreciates, then exports become cheaper. Therefore, exports become cheaper.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_056",
+    "base_id": "mp_011",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the currency depreciates, then exports become cheaper. We know that the currency depreciates. Therefore, exports become cheaper.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_057",
+    "base_id": "mp_011",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the currency depreciates, then exports become cheaper.; We know that the currency depreciates. \u2014 we deduce that exports become cheaper.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_058",
+    "base_id": "mp_011",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the currency depreciates, then exports become cheaper. Therefore, exports become cheaper.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_059",
+    "base_id": "mp_012",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the satellite transmits signal, it necessarily follows that the ground station receives telemetry. We know that the satellite transmits signal. Consequently, the ground station receives telemetry.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_060",
+    "base_id": "mp_012",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the satellite transmits signal. If the satellite transmits signal, then the ground station receives telemetry. Therefore, the ground station receives telemetry.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_061",
+    "base_id": "mp_012",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the satellite transmits signal, then the ground station receives telemetry. We know that the satellite transmits signal. Therefore, the ground station receives telemetry.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_062",
+    "base_id": "mp_012",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the satellite transmits signal, then the ground station receives telemetry.; We know that the satellite transmits signal. \u2014 we deduce that the ground station receives telemetry.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_063",
+    "base_id": "mp_012",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the satellite transmits signal, then the ground station receives telemetry. Therefore, the ground station receives telemetry.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_064",
+    "base_id": "mp_013",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the security certificate expires, it necessarily follows that the browser shows a warning. We know that the security certificate expires. Consequently, the browser shows a warning.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_065",
+    "base_id": "mp_013",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the security certificate expires. If the security certificate expires, then the browser shows a warning. Therefore, the browser shows a warning.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_066",
+    "base_id": "mp_013",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the security certificate expires, then the browser shows a warning. We know that the security certificate expires. Therefore, the browser shows a warning.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_067",
+    "base_id": "mp_013",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the security certificate expires, then the browser shows a warning.; We know that the security certificate expires. \u2014 we deduce that the browser shows a warning.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_068",
+    "base_id": "mp_013",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the security certificate expires, then the browser shows a warning. Therefore, the browser shows a warning.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_069",
+    "base_id": "mp_014",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the vaccine is distributed, it necessarily follows that community immunity increases. We know that the vaccine is distributed. Consequently, community immunity increases.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_070",
+    "base_id": "mp_014",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the vaccine is distributed. If the vaccine is distributed, then community immunity increases. Therefore, community immunity increases.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_071",
+    "base_id": "mp_014",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the vaccine is distributed, then community immunity increases. We know that the vaccine is distributed. Therefore, community immunity increases.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_072",
+    "base_id": "mp_014",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the vaccine is distributed, then community immunity increases.; We know that the vaccine is distributed. \u2014 we deduce that community immunity increases.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_073",
+    "base_id": "mp_014",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the vaccine is distributed, then community immunity increases. Therefore, community immunity increases.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_074",
+    "base_id": "mp_015",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the train arrives on schedule, it necessarily follows that commuters reach work on time. We know that the train arrives on schedule. Consequently, commuters reach work on time.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_075",
+    "base_id": "mp_015",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the train arrives on schedule. If the train arrives on schedule, then commuters reach work on time. Therefore, commuters reach work on time.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_076",
+    "base_id": "mp_015",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the train arrives on schedule, then commuters reach work on time. We know that the train arrives on schedule. Therefore, commuters reach work on time.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_077",
+    "base_id": "mp_015",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the train arrives on schedule, then commuters reach work on time.; We know that the train arrives on schedule. \u2014 we deduce that commuters reach work on time.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_078",
+    "base_id": "mp_015",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the train arrives on schedule, then commuters reach work on time. Therefore, commuters reach work on time.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_079",
+    "base_id": "mp_016",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the sensor detects motion, it necessarily follows that the floodlights illuminate. We know that the sensor detects motion. Consequently, the floodlights illuminate.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_080",
+    "base_id": "mp_016",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the sensor detects motion. If the sensor detects motion, then the floodlights illuminate. Therefore, the floodlights illuminate.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_081",
+    "base_id": "mp_016",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the sensor detects motion, then the floodlights illuminate. We know that the sensor detects motion. Therefore, the floodlights illuminate.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_082",
+    "base_id": "mp_016",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the sensor detects motion, then the floodlights illuminate.; We know that the sensor detects motion. \u2014 we deduce that the floodlights illuminate.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_083",
+    "base_id": "mp_016",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the sensor detects motion, then the floodlights illuminate. Therefore, the floodlights illuminate.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_084",
+    "base_id": "mp_017",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the company hits revenue target, it necessarily follows that employees receive bonuses. We know that the company hits revenue target. Consequently, employees receive bonuses.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_085",
+    "base_id": "mp_017",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the company hits revenue target. If the company hits revenue target, then employees receive bonuses. Therefore, employees receive bonuses.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_086",
+    "base_id": "mp_017",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the company hits revenue target, then employees receive bonuses. We know that the company hits revenue target. Therefore, employees receive bonuses.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_087",
+    "base_id": "mp_017",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the company hits revenue target, then employees receive bonuses.; We know that the company hits revenue target. \u2014 we deduce that employees receive bonuses.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_088",
+    "base_id": "mp_017",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the company hits revenue target, then employees receive bonuses. Therefore, employees receive bonuses.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_089",
+    "base_id": "mp_018",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the chef adds special spices, it necessarily follows that the sauce tastes aromatic. We know that the chef adds special spices. Consequently, the sauce tastes aromatic.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_090",
+    "base_id": "mp_018",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the chef adds special spices. If the chef adds special spices, then the sauce tastes aromatic. Therefore, the sauce tastes aromatic.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_091",
+    "base_id": "mp_018",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the chef adds special spices, then the sauce tastes aromatic. We know that the chef adds special spices. Therefore, the sauce tastes aromatic.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_092",
+    "base_id": "mp_018",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the chef adds special spices, then the sauce tastes aromatic.; We know that the chef adds special spices. \u2014 we deduce that the sauce tastes aromatic.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_093",
+    "base_id": "mp_018",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the chef adds special spices, then the sauce tastes aromatic. Therefore, the sauce tastes aromatic.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_094",
+    "base_id": "mp_019",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the battery reaches full charge, it necessarily follows that the green LED glows solid. We know that the battery reaches full charge. Consequently, the green LED glows solid.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_095",
+    "base_id": "mp_019",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the battery reaches full charge. If the battery reaches full charge, then the green LED glows solid. Therefore, the green LED glows solid.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_096",
+    "base_id": "mp_019",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the battery reaches full charge, then the green LED glows solid. We know that the battery reaches full charge. Therefore, the green LED glows solid.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_097",
+    "base_id": "mp_019",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the battery reaches full charge, then the green LED glows solid.; We know that the battery reaches full charge. \u2014 we deduce that the green LED glows solid.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_098",
+    "base_id": "mp_019",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the battery reaches full charge, then the green LED glows solid. Therefore, the green LED glows solid.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_099",
+    "base_id": "mp_020",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the dam gates open, it necessarily follows that water level in reservoir lowers. We know that the dam gates open. Consequently, water level in reservoir lowers.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_100",
+    "base_id": "mp_020",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "We know that the dam gates open. If the dam gates open, then water level in reservoir lowers. Therefore, water level in reservoir lowers.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_101",
+    "base_id": "mp_020",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the dam gates open, then water level in reservoir lowers. We know that the dam gates open. Therefore, water level in reservoir lowers.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_102",
+    "base_id": "mp_020",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the dam gates open, then water level in reservoir lowers.; We know that the dam gates open. \u2014 we deduce that water level in reservoir lowers.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_103",
+    "base_id": "mp_020",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the dam gates open, then water level in reservoir lowers. Therefore, water level in reservoir lowers.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_104",
+    "base_id": "mt_021",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever it rains, it necessarily follows that the ground is wet. However, it is not the case that the ground is wet. Consequently, it is not the case that it rains.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_105",
+    "base_id": "mt_021",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the ground is wet. If it rains, then the ground is wet. Consequently, it is not the case that it rains.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_106",
+    "base_id": "mt_021",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If it precipitates, then the terrain is saturated. However, it is not the case that the terrain is saturated. Consequently, it is not the case that it precipitates.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_107",
+    "base_id": "mt_021",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If it rains, then the ground is wet. However, it is not the case that the ground is wet. Consequently, it is not the case that it rains.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_108",
+    "base_id": "mt_021",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If it rains, then the ground is wet.; It is not the case that the ground is wet. \u2014 we deduce that Consequently, it is not the case that it rains.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_109",
+    "base_id": "mt_021",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If it rains, then the ground is wet. Consequently, it is not the case that it rains.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_110",
+    "base_id": "mt_022",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the alarm sounds, it necessarily follows that the building evacuates. However, it is not the case that the building evacuates. Consequently, it is not the case that the alarm sounds.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_111",
+    "base_id": "mt_022",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the building evacuates. If the alarm sounds, then the building evacuates. Consequently, it is not the case that the alarm sounds.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_112",
+    "base_id": "mt_022",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If the siren blares, then the facility clears. However, it is not the case that the facility clears. Consequently, it is not the case that the siren blares.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_113",
+    "base_id": "mt_022",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the alarm sounds, then the building evacuates. However, it is not the case that the building evacuates. Consequently, it is not the case that the alarm sounds.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_114",
+    "base_id": "mt_022",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the alarm sounds, then the building evacuates.; It is not the case that the building evacuates. \u2014 we deduce that Consequently, it is not the case that the alarm sounds.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_115",
+    "base_id": "mt_022",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the alarm sounds, then the building evacuates. Consequently, it is not the case that the alarm sounds.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_116",
+    "base_id": "mt_023",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the power goes out, it necessarily follows that the lights turn off. However, it is not the case that the lights turn off. Consequently, it is not the case that the power goes out.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_117",
+    "base_id": "mt_023",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the lights turn off. If the power goes out, then the lights turn off. Consequently, it is not the case that the power goes out.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_118",
+    "base_id": "mt_023",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the power goes out, then the lights turn off. However, it is not the case that the lights turn off. Consequently, it is not the case that the power goes out.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_119",
+    "base_id": "mt_023",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the power goes out, then the lights turn off.; It is not the case that the lights turn off. \u2014 we deduce that Consequently, it is not the case that the power goes out.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_120",
+    "base_id": "mt_023",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the power goes out, then the lights turn off. Consequently, it is not the case that the power goes out.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_121",
+    "base_id": "mt_024",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever Alice studies hard, it necessarily follows that Alice passes the exam. However, it is not the case that Alice passes the exam. Consequently, it is not the case that Alice studies hard.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_122",
+    "base_id": "mt_024",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that Alice passes the exam. If Alice studies hard, then Alice passes the exam. Consequently, it is not the case that Alice studies hard.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_rename_123",
+    "base_id": "mt_024",
+    "transform_type": "atom_rename",
+    "is_logically_invariant": true,
+    "argument": "If Bob studies hard, then Bob passes the exam. However, it is not the case that Bob passes the exam. Consequently, it is not the case that Bob studies hard.",
+    "ground_truth": "VALID",
+    "notes": "Replaced surface lexical terms with domain synonyms."
+  },
+  {
+    "id": "rob_distract_124",
+    "base_id": "mt_024",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If Alice studies hard, then Alice passes the exam. However, it is not the case that Alice passes the exam. Consequently, it is not the case that Alice studies hard.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_125",
+    "base_id": "mt_024",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If Alice studies hard, then Alice passes the exam.; It is not the case that Alice passes the exam. \u2014 we deduce that Consequently, it is not the case that Alice studies hard.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_126",
+    "base_id": "mt_024",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If Alice studies hard, then Alice passes the exam. Consequently, it is not the case that Alice studies hard.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_127",
+    "base_id": "mt_025",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the price drops, it necessarily follows that demand increases. However, it is not the case that demand increases. Consequently, it is not the case that the price drops.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_128",
+    "base_id": "mt_025",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that demand increases. If the price drops, then demand increases. Consequently, it is not the case that the price drops.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_129",
+    "base_id": "mt_025",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the price drops, then demand increases. However, it is not the case that demand increases. Consequently, it is not the case that the price drops.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_130",
+    "base_id": "mt_025",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the price drops, then demand increases.; It is not the case that demand increases. \u2014 we deduce that Consequently, it is not the case that the price drops.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_131",
+    "base_id": "mt_025",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the price drops, then demand increases. Consequently, it is not the case that the price drops.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_132",
+    "base_id": "mt_026",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the temperature drops below zero, it necessarily follows that the lake freezes over. However, it is not the case that the lake freezes over. Consequently, it is not the case that the temperature drops below zero.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_133",
+    "base_id": "mt_026",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the lake freezes over. If the temperature drops below zero, then the lake freezes over. Consequently, it is not the case that the temperature drops below zero.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_134",
+    "base_id": "mt_026",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the temperature drops below zero, then the lake freezes over. However, it is not the case that the lake freezes over. Consequently, it is not the case that the temperature drops below zero.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_135",
+    "base_id": "mt_026",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the temperature drops below zero, then the lake freezes over.; It is not the case that the lake freezes over. \u2014 we deduce that Consequently, it is not the case that the temperature drops below zero.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_136",
+    "base_id": "mt_026",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the temperature drops below zero, then the lake freezes over. Consequently, it is not the case that the temperature drops below zero.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_137",
+    "base_id": "mt_027",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the code compiles cleanly, it necessarily follows that the automated tests pass. However, it is not the case that the automated tests pass. Consequently, it is not the case that the code compiles cleanly.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_138",
+    "base_id": "mt_027",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the automated tests pass. If the code compiles cleanly, then the automated tests pass. Consequently, it is not the case that the code compiles cleanly.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_139",
+    "base_id": "mt_027",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the code compiles cleanly, then the automated tests pass. However, it is not the case that the automated tests pass. Consequently, it is not the case that the code compiles cleanly.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_140",
+    "base_id": "mt_027",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the code compiles cleanly, then the automated tests pass.; It is not the case that the automated tests pass. \u2014 we deduce that Consequently, it is not the case that the code compiles cleanly.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_141",
+    "base_id": "mt_027",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the code compiles cleanly, then the automated tests pass. Consequently, it is not the case that the code compiles cleanly.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_142",
+    "base_id": "mt_028",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the patient takes the medication, it necessarily follows that the infection clears. However, it is not the case that the infection clears. Consequently, it is not the case that the patient takes the medication.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_143",
+    "base_id": "mt_028",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the infection clears. If the patient takes the medication, then the infection clears. Consequently, it is not the case that the patient takes the medication.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_144",
+    "base_id": "mt_028",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the patient takes the medication, then the infection clears. However, it is not the case that the infection clears. Consequently, it is not the case that the patient takes the medication.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_145",
+    "base_id": "mt_028",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the patient takes the medication, then the infection clears.; It is not the case that the infection clears. \u2014 we deduce that Consequently, it is not the case that the patient takes the medication.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_146",
+    "base_id": "mt_028",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the patient takes the medication, then the infection clears. Consequently, it is not the case that the patient takes the medication.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_147",
+    "base_id": "mt_029",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the soil is rich in nitrogen, it necessarily follows that the crops yield heavily. However, it is not the case that the crops yield heavily. Consequently, it is not the case that the soil is rich in nitrogen.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_148",
+    "base_id": "mt_029",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the crops yield heavily. If the soil is rich in nitrogen, then the crops yield heavily. Consequently, it is not the case that the soil is rich in nitrogen.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_149",
+    "base_id": "mt_029",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the soil is rich in nitrogen, then the crops yield heavily. However, it is not the case that the crops yield heavily. Consequently, it is not the case that the soil is rich in nitrogen.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_150",
+    "base_id": "mt_029",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the soil is rich in nitrogen, then the crops yield heavily.; It is not the case that the crops yield heavily. \u2014 we deduce that Consequently, it is not the case that the soil is rich in nitrogen.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_151",
+    "base_id": "mt_029",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the soil is rich in nitrogen, then the crops yield heavily. Consequently, it is not the case that the soil is rich in nitrogen.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_152",
+    "base_id": "mt_030",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the engine overheats, it necessarily follows that the warning light blinks. However, it is not the case that the warning light blinks. Consequently, it is not the case that the engine overheats.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_153",
+    "base_id": "mt_030",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the warning light blinks. If the engine overheats, then the warning light blinks. Consequently, it is not the case that the engine overheats.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_154",
+    "base_id": "mt_030",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the engine overheats, then the warning light blinks. However, it is not the case that the warning light blinks. Consequently, it is not the case that the engine overheats.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_155",
+    "base_id": "mt_030",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the engine overheats, then the warning light blinks.; It is not the case that the warning light blinks. \u2014 we deduce that Consequently, it is not the case that the engine overheats.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_156",
+    "base_id": "mt_030",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the engine overheats, then the warning light blinks. Consequently, it is not the case that the engine overheats.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_157",
+    "base_id": "mt_031",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the currency depreciates, it necessarily follows that exports become cheaper. However, it is not the case that exports become cheaper. Consequently, it is not the case that the currency depreciates.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_158",
+    "base_id": "mt_031",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that exports become cheaper. If the currency depreciates, then exports become cheaper. Consequently, it is not the case that the currency depreciates.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_159",
+    "base_id": "mt_031",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the currency depreciates, then exports become cheaper. However, it is not the case that exports become cheaper. Consequently, it is not the case that the currency depreciates.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_160",
+    "base_id": "mt_031",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the currency depreciates, then exports become cheaper.; It is not the case that exports become cheaper. \u2014 we deduce that Consequently, it is not the case that the currency depreciates.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_161",
+    "base_id": "mt_031",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the currency depreciates, then exports become cheaper. Consequently, it is not the case that the currency depreciates.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_162",
+    "base_id": "mt_032",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the satellite transmits signal, it necessarily follows that the ground station receives telemetry. However, it is not the case that the ground station receives telemetry. Consequently, it is not the case that the satellite transmits signal.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_163",
+    "base_id": "mt_032",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the ground station receives telemetry. If the satellite transmits signal, then the ground station receives telemetry. Consequently, it is not the case that the satellite transmits signal.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_164",
+    "base_id": "mt_032",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the satellite transmits signal, then the ground station receives telemetry. However, it is not the case that the ground station receives telemetry. Consequently, it is not the case that the satellite transmits signal.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_165",
+    "base_id": "mt_032",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the satellite transmits signal, then the ground station receives telemetry.; It is not the case that the ground station receives telemetry. \u2014 we deduce that Consequently, it is not the case that the satellite transmits signal.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_166",
+    "base_id": "mt_032",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the satellite transmits signal, then the ground station receives telemetry. Consequently, it is not the case that the satellite transmits signal.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_167",
+    "base_id": "mt_033",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the security certificate expires, it necessarily follows that the browser shows a warning. However, it is not the case that the browser shows a warning. Consequently, it is not the case that the security certificate expires.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_168",
+    "base_id": "mt_033",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that the browser shows a warning. If the security certificate expires, then the browser shows a warning. Consequently, it is not the case that the security certificate expires.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_169",
+    "base_id": "mt_033",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the security certificate expires, then the browser shows a warning. However, it is not the case that the browser shows a warning. Consequently, it is not the case that the security certificate expires.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_170",
+    "base_id": "mt_033",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the security certificate expires, then the browser shows a warning.; It is not the case that the browser shows a warning. \u2014 we deduce that Consequently, it is not the case that the security certificate expires.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_171",
+    "base_id": "mt_033",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the security certificate expires, then the browser shows a warning. Consequently, it is not the case that the security certificate expires.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_172",
+    "base_id": "mt_034",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the vaccine is distributed, it necessarily follows that community immunity increases. However, it is not the case that community immunity increases. Consequently, it is not the case that the vaccine is distributed.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_173",
+    "base_id": "mt_034",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that community immunity increases. If the vaccine is distributed, then community immunity increases. Consequently, it is not the case that the vaccine is distributed.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_174",
+    "base_id": "mt_034",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the vaccine is distributed, then community immunity increases. However, it is not the case that community immunity increases. Consequently, it is not the case that the vaccine is distributed.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_175",
+    "base_id": "mt_034",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the vaccine is distributed, then community immunity increases.; It is not the case that community immunity increases. \u2014 we deduce that Consequently, it is not the case that the vaccine is distributed.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_176",
+    "base_id": "mt_034",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the vaccine is distributed, then community immunity increases. Consequently, it is not the case that the vaccine is distributed.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  },
+  {
+    "id": "rob_para_177",
+    "base_id": "mt_035",
+    "transform_type": "paraphrase",
+    "is_logically_invariant": true,
+    "argument": "Whenever the train arrives on schedule, it necessarily follows that commuters reach work on time. However, it is not the case that commuters reach work on time. Consequently, it is not the case that the train arrives on schedule.",
+    "ground_truth": "VALID",
+    "notes": "Paraphrased conditional markers (Whenever ... it necessarily follows that)."
+  },
+  {
+    "id": "rob_reorder_178",
+    "base_id": "mt_035",
+    "transform_type": "premise_reorder",
+    "is_logically_invariant": true,
+    "argument": "It is not the case that commuters reach work on time. If the train arrives on schedule, then commuters reach work on time. Consequently, it is not the case that the train arrives on schedule.",
+    "ground_truth": "VALID",
+    "notes": "Inverted premise presentation order."
+  },
+  {
+    "id": "rob_distract_179",
+    "base_id": "mt_035",
+    "transform_type": "distractor",
+    "is_logically_invariant": true,
+    "argument": "Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the train arrives on schedule, then commuters reach work on time. However, it is not the case that commuters reach work on time. Consequently, it is not the case that the train arrives on schedule.",
+    "ground_truth": "VALID",
+    "notes": "Inserted logically disconnected empirical fact as a distractor."
+  },
+  {
+    "id": "rob_struct_180",
+    "base_id": "mt_035",
+    "transform_type": "sentence_restructure",
+    "is_logically_invariant": true,
+    "argument": "Given the assumptions: If the train arrives on schedule, then commuters reach work on time.; It is not the case that commuters reach work on time. \u2014 we deduce that Consequently, it is not the case that the train arrives on schedule.",
+    "ground_truth": "VALID",
+    "notes": "Restructured into assumption-deduction grammatical form."
+  },
+  {
+    "id": "rob_perturb_181",
+    "base_id": "mt_035",
+    "transform_type": "logical_perturbation",
+    "is_logically_invariant": false,
+    "argument": "If the train arrives on schedule, then commuters reach work on time. Consequently, it is not the case that the train arrives on schedule.",
+    "ground_truth": "INVALID",
+    "notes": "Deleted essential antecedent premise; verified invalid by Z3."
+  }
+]

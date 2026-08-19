@@ -1,0 +1,29 @@
+You are an expert formal epistemologist and semanticist.
+
+Task: Evaluate whether a symbolic solver's counterexample is a FAITHFUL critique of the original natural language argument or if it reveals a FORMALIZATION ERROR.
+
+Context:
+A symbolic solver (Z3) returned SAT (a countermodel where all formalized premises evaluate to True, but the formalized conclusion evaluates to False).
+
+Input Data:
+- Original Natural Language Argument:
+  Premises: {premises}
+  Conclusion: {conclusion}
+- Current Formal Logic Translation:
+  Formal Premises: {formal_premises}
+  Formal Conclusion: {formal_conclusion}
+- Solver-Generated Countermodel:
+  Variable Assignments: {countermodel}
+
+Evaluation Protocol:
+1. Translate the solver's variable assignments back into the context of the natural language argument.
+2. In this specific scenario, do the real-world natural language premises actually hold true while the natural language conclusion is false?
+3. If YES: The formalization accurately captures the argument, and the argument itself is GENUINELY INVALID.
+4. If NO: The countermodel only works because the formal logic translation misrepresented the English meaning (e.g. inverted an implication, missed a negation, conflated distinct concepts, or treated an 'if and only if' as a one-way 'if').
+
+Respond ONLY with a JSON object:
+{
+  "faithfulness": "FAITHFUL" | "NOT_FAITHFUL" | "AMBIGUOUS",
+  "reasoning": "<detailed explanation of whether this countermodel is a real counterexample to the English argument>",
+  "suspected_formalization_error": "<description of formalization mistake if NOT_FAITHFUL, else null>"
+}

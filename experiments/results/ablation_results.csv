@@ -1,0 +1,6 @@
+condition,accuracy,precision,recall,f1,false_positive_rate,false_negative_rate,formalization_rate,total_examples,correct,ci_95_acc_lower,ci_95_acc_upper
+A_LLM_ONLY,1.0,1.0,1.0,1.0,0.0,0.0,1.0,12,12,1.0,1.0
+B_LLM_STRUCTURED,0.9167,1.0,0.9167,0.9565,0.0,0.0833,1.0,12,11,0.75,1.0
+C_LLM_Z3,1.0,1.0,1.0,1.0,0.0,0.0,1.0,12,12,1.0,1.0
+D_ENHANCED_Z3_CORRECTION,1.0,1.0,1.0,1.0,0.0,0.0,1.0,12,12,1.0,1.0
+D_WITHOUT_CANDIDATES,1.0,1.0,1.0,1.0,0.0,0.0,1.0,12,12,1.0,1.0

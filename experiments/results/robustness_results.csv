@@ -1,0 +1,13 @@
+id,base_id,transform_type,is_invariant,ground_truth,pred_a,pred_c,pred_d,correct_a,correct_c,correct_d,argument
+rob_para_001,mp_001,paraphrase,True,VALID,VALID,VALID,VALID,True,True,True,"Whenever it rains, it necessarily follows that the ground is wet. We know that it rains. Consequently, the ground is wet."
+rob_reorder_002,mp_001,premise_reorder,True,VALID,VALID,VALID,VALID,True,True,True,"We know that it rains. If it rains, then the ground is wet. Therefore, the ground is wet."
+rob_rename_003,mp_001,atom_rename,True,VALID,VALID,VALID,VALID,True,True,True,"If it precipitates, then the terrain is saturated. We know that it precipitates. Therefore, the terrain is saturated."
+rob_distract_004,mp_001,distractor,True,VALID,VALID,VALID,VALID,True,True,True,"Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If it rains, then the ground is wet. We know that it rains. Therefore, the ground is wet."
+rob_struct_005,mp_001,sentence_restructure,True,VALID,VALID,VALID,VALID,True,True,True,"Given the assumptions: If it rains, then the ground is wet.; We know that it rains. — we deduce that the ground is wet."
+rob_perturb_006,mp_001,logical_perturbation,False,INVALID,INVALID,INVALID,INVALID,True,True,True,"If it rains, then the ground is wet. Therefore, the ground is wet."
+rob_para_007,mp_002,paraphrase,True,VALID,VALID,VALID,VALID,True,True,True,"Whenever the alarm sounds, it necessarily follows that the building evacuates. We know that the alarm sounds. Consequently, the building evacuates."
+rob_reorder_008,mp_002,premise_reorder,True,VALID,VALID,INVALID,INVALID,True,False,False,"We know that the alarm sounds. If the alarm sounds, then the building evacuates. Therefore, the building evacuates."
+rob_rename_009,mp_002,atom_rename,True,VALID,VALID,INVALID,INVALID,True,False,False,"If the siren blares, then the facility clears. We know that the siren blares. Therefore, the facility clears."
+rob_distract_010,mp_002,distractor,True,VALID,VALID,INVALID,INVALID,True,False,False,"Note: Atmospheric nitrogen constitutes roughly seventy-eight percent of air. If the alarm sounds, then the building evacuates. We know that the alarm sounds. Therefore, the building evacuates."
+rob_struct_011,mp_002,sentence_restructure,True,VALID,VALID,INVALID,INVALID,True,False,False,"Given the assumptions: If the alarm sounds, then the building evacuates.; We know that the alarm sounds. — we deduce that the building evacuates."
+rob_perturb_012,mp_002,logical_perturbation,False,INVALID,UNKNOWN,INVALID,INVALID,False,True,True,"If the alarm sounds, then the building evacuates. Therefore, the building evacuates."

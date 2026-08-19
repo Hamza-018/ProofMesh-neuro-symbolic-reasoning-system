@@ -1,0 +1,87 @@
+================================================================================
+PROOFMESH — QUICK START & RUNNING COMMANDS GUIDE
+================================================================================
+
+This file contains all commands to start, test, and run experiments in ProofMesh.
+
+--------------------------------------------------------------------------------
+1. START THE BACKEND SERVER (FastAPI + Z3 SMT Solver)
+--------------------------------------------------------------------------------
+Open a Terminal / PowerShell window and run:
+
+cd d:\A\proofmesh\backend
+python -m uvicorn app.main:app --port 8000 --host 127.0.0.1 --reload
+
+* Backend URL:      http://127.0.0.1:8000
+* Health Check:     http://127.0.0.1:8000/api/health
+* Swagger API Docs: http://127.0.0.1:8000/docs
+
+
+--------------------------------------------------------------------------------
+2. START THE FRONTEND (React + Vite + Tailwind + ReactFlow)
+--------------------------------------------------------------------------------
+Open a SECOND Terminal / PowerShell window and run:
+
+cd d:\A\proofmesh\frontend
+npm run dev
+
+* Frontend UI URL:  http://127.0.0.1:5173
+  (Includes Interactive Argument Verifier, Logic Graph, and Experiments Dashboard)
+
+
+--------------------------------------------------------------------------------
+3. RUN AUTOMATED UNIT TESTS (52/52 Tests)
+--------------------------------------------------------------------------------
+From PowerShell:
+
+cd d:\A\proofmesh\backend
+pytest tests/ -v
+
+
+--------------------------------------------------------------------------------
+4. RUN SYSTEM SMOKE TEST (Deterministic & Live Neuro-Symbolic Verification)
+--------------------------------------------------------------------------------
+From PowerShell:
+
+cd d:\A\proofmesh
+python scripts/run_smoke_test.py
+
+
+--------------------------------------------------------------------------------
+5. RUN COMPLETE ACCEPTANCE TEST (All Logic & Fallacy Verification Scenarios)
+--------------------------------------------------------------------------------
+From PowerShell:
+
+cd d:\A\proofmesh
+python scripts/run_acceptance_suite.py
+
+
+--------------------------------------------------------------------------------
+6. RUN RESEARCH BENCHMARK EXPERIMENTS (Conditions A, B, C, D + Robustness)
+--------------------------------------------------------------------------------
+To run the ablation study and generate all CSV & JSON research artifacts:
+
+cd d:\A\proofmesh
+python scripts/run_benchmark_eval.py
+
+Generated artifacts in d:\A\proofmesh\experiments\results\:
+- summary.json
+- ablation_results.csv
+- llm_only_results.csv
+- structured_results.csv
+- proofmesh_results.csv
+- enhanced_proofmesh_results.csv
+- robustness_results.csv
+- robustness_summary.json
+- error_analysis.csv
+- statistical_results.json
+
+
+--------------------------------------------------------------------------------
+7. ONE-COMMAND BATCH SCRIPT (Starts Both Backend & Frontend)
+--------------------------------------------------------------------------------
+You can double-click or run:
+
+d:\A\proofmesh\start_all.bat
+
+================================================================================
