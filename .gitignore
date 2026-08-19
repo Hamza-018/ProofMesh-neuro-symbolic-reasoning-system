@@ -2,20 +2,41 @@
 # PROOFMESH .GITIGNORE
 # ==============================================================================
 
-# Environment variables & API keys (CRITICAL - NEVER COMMIT REAL KEYS)
+# ── Secrets & Environment Files (CRITICAL - NEVER COMMIT REAL KEYS) ───────────
 .env
 *.env
 backend/.env
 backend/*.env
 .env.local
 .env.*.local
+*.pem
+*.key
 
-# Python
+# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
-*.py[cod]
+*.py[codz]
 *$py.class
 *.so
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
 env/
 venv/
 ENV/
@@ -23,21 +44,31 @@ env.bak/
 venv.bak/
 .venv/
 
-# SQLite & Databases
-*.db
-*.sqlite
-*.sqlite3
-proofmesh.db
-backend/proofmesh.db
-
-# Testing & Coverage
-.pytest_cache/
-.coverage
+# ── Testing & Code Coverage ──────────────────────────────────────────────────
 htmlcov/
 .tox/
 .nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
 
-# Node.js & Frontend
+# ── SQLite & Local Databases ─────────────────────────────────────────────────
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+proofmesh.db
+backend/proofmesh.db
+
+# ── Node.js & React Frontend ─────────────────────────────────────────────────
 node_modules/
 frontend/node_modules/
 npm-debug.log*
@@ -45,23 +76,20 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
-
-# Build outputs
-dist/
 frontend/dist/
-build/
-*.egg-info/
-.eggs/
+dist/
+.eslintcache
 
-# IDE & Editor files
-.vscode/
+# ── IDEs, Editors & Operating System ──────────────────────────────────────────
 .idea/
+.vscode/
 *.swp
 *.swo
 *~
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Gemini & Agent Artifacts
+# ── Agent Logs & Scratch Files ────────────────────────────────────────────────
 .gemini/
 scratch/
